@@ -14,6 +14,8 @@ Please note that the folders are structured based on subjects. Inside each subje
     * lfp
       * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_left.edf
       * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_right.edf
+    * notes
+      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_notes.txt
     * anat
       * sub-1001_ses-01_FLAIR_run-[2-digit run number].json
       * sub-1001_ses-01_FLAIR_run-[2-digit run number].nii.gz
