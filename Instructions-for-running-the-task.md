@@ -26,8 +26,8 @@
 
 ![](https://github.com/tghafari/STN-stimulation-oscillation/blob/main/figures/figures/Aspose.Words.1c341cbf-9dad-486f-a8cb-d71b90ab1a44.006.png)
 
-   - First participant: S1001
-   - Second participant: S1002
+   - First participant: S101
+   - Second participant: S102
    - So on and so forth
    - If you would like to test the paradigm for ‘Subject Code’ put: T101, T102, …. (so that it does not overwrite the subject data)
    - Press ‘OK’ when done.
