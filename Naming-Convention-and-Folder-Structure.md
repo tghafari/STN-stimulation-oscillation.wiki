@@ -1,4 +1,4 @@
-# 1. Structure of folders
+# Structure of folders
 Please note that the folders are structured based on subjects. Inside each subject folder there will be all their data according to the data type.
 
 **Template:**
