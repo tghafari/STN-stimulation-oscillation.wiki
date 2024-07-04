@@ -3,24 +3,24 @@ Please note that the folders are structured based on subjects. Inside each subje
 
 **Template:**
 
-* sub-[4-digit Subject number]
+* sub-[3-digit Subject number]
   * ses-[2-digit session number]
     * eeg
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_eeg.eeg
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_eeg.vhdr
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_eeg.vmrk
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_eeg.eeg
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_eeg.vhdr
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_eeg.vmrk
     * beh
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_logfile.mat
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_logfile.mat
     * lfp
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_left.edf
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_right.edf
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_left.edf
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_right.edf
     * notes
-      * sub-1001_ses-01_task-SpAtt_run-[2-digit run number]_notes.txt
+      * sub-101_ses-01_task-SpAtt_run-[2-digit run number]_notes.txt
     * anat
-      * sub-1001_ses-01_FLAIR_run-[2-digit run number].json
-      * sub-1001_ses-01_FLAIR_run-[2-digit run number].nii.gz
-      * sub-1001_ses-01_T1W_run-[2-digit run number].nii.gz
-      * sub-1001_ses-01_T1W_run-[2-digit run number].json
+      * sub-101_ses-01_FLAIR_run-[2-digit run number].json
+      * sub-101_ses-01_FLAIR_run-[2-digit run number].nii.gz
+      * sub-101_ses-01_T1W_run-[2-digit run number].nii.gz
+      * sub-101_ses-01_T1W_run-[2-digit run number].json
 
 * Derivatives
   * sub
@@ -28,9 +28,9 @@ Please note that the folders are structured based on subjects. Inside each subje
 
 **Description**
 * subject ID: 
-  * 4-digit Subject number
-    * this is the participant code with two extra digis [10] in the beginning of the code. 
-    * for example: sub-01 -> sub-1001
+  * 3-digit Subject number
+    * this is the participant code with one extra digi [1] in the beginning of the code. 
+    * for example: sub-01 -> sub-101
 
 * session ID:
   * 2-digit session code:
