@@ -6,7 +6,7 @@ The stimulation and LFP recording will be done using this table
 |Participant 2_wmf|Right stim- no rec|Left stim- no rec|no_stim-left rec|no_stim-right rec|
 |sub-101|no_stim-left rec|no_stim-right rec|Right stim- no rec|Left stim- no rec|
 |sub-102|no_stim-left rec|no_stim-right rec|Left stim- no rec|Right stim- no rec|
-|Sub-03|Right stim- no rec|no_stim-left rec|no_stim-right rec|Left stim- no rec|
+|Sub-103|Right stim- no rec|no_stim-left rec|no_stim-right rec|Left stim- no rec|
 |Sub-04|Right stim- no rec|Left stim- no rec|no_stim-left rec|no_stim-right rec|
 |Sub-05|Left stim- no rec|Right stim- no rec|no_stim-left rec|no_stim-right rec|
 |sub-106|Left stim- no rec|no_stim-left rec|no_stim-right rec|Right stim- no rec|
