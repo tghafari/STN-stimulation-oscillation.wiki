@@ -12,19 +12,19 @@ The stimulation and LFP recording will be done using this table
 |sub-106|Left stim- no rec|no_stim-left rec|no_stim-right rec|Right stim- no rec|
 |sub-107|no_stim-right rec|no_stim-left rec|Right stim- no rec|Left stim- no rec|
 |sub-108|no_stim-right rec|no_stim-left rec|Left stim- no rec|Right stim- no rec|
-|sub-109|Right stim- no rec|no_stim-right rec|no_stim-left rec|Left stim- no rec|
+|sub-109|No|data|for this|subject|
 |sub-110|Right stim- no rec|Left stim- no rec|no_stim-right rec|no_stim-left rec|
 |sub-111|Left stim- no rec|Right stim- no rec|no_stim-right rec|no_stim-left rec|
 |sub-112|Left stim- no rec|no_stim-right rec|no_stim-left rec|Right stim- no rec|
 |sub-113|no_stim-left rec|no_stim-right rec|Right stim- no rec|Left stim- no rec|
 |sub-114|no_stim-left rec|no_stim-right rec|Left stim- no rec|Right stim- no rec|
-|Sub-115|Right stim- no rec|no_stim-left rec|no_stim-right rec|Left stim- no rec|
-|Sub-116|Right stim- no rec|Left stim- no rec|no_stim-left rec|no_stim-right rec|
-|Sub-117|Left stim- no rec|Right stim- no rec|no_stim-left rec|no_stim-right rec|
-|sub-118|Left stim- no rec|no_stim-left rec|no_stim-right rec|Right stim- no rec|
+|Sub-115|Right stim- no rec|Left stim- no rec|no_stim-right rec|no_stim-left rec|
+|Sub-116*|Right stim- no rec|Left stim- no rec|no_stim-left rec|no_stim-right rec|
+|Sub-117*|Left stim- no rec|Right stim- no rec|no_stim-left rec|no_stim-right rec|
+|sub-118|Left stim (130Hz)- no rec|no_stim-left rec|no_stim-right rec|Right stim (120Hz)- no rec|
 |sub-119|no_stim-right rec|no_stim-left rec|Right stim- no rec|Left stim- no rec|
-|sub-120|no_stim-right rec|no_stim-left rec|Left stim- no rec|Right stim- no rec|
+|sub-120|Left stim-no rec|Right stim-no rec|no_stim-right rec|no_stim-left rec|
 |sub-121|Right stim- no rec|no_stim-right rec|no_stim-left rec|Left stim- no rec|
 |sub-122|Right stim- no rec|Left stim- no rec|no_stim-right rec|no_stim-left rec|
 |sub-123|Left stim- no rec|Right stim- no rec|no_stim-right rec|no_stim-left rec|
-|sub-124|Left stim- no rec|no_stim-right rec|no_stim-left rec|Right stim- no rec|
+|sub-124*|Left stim- no rec|no_stim-right rec|no_stim-left rec|Right stim- no rec|
